@@ -1,0 +1,99 @@
+{
+  "id": "exam_web",
+  "title": "Web前端基础测试",
+  "timeLimit": 1800,
+  "description": "考察HTML、CSS、JavaScript基础知识，共12题，满分100分",
+  "questions": [
+    {
+      "id": "w1",
+      "type": "single",
+      "title": "HTML中，哪个标签用于定义文档的头部区域？",
+      "options": ["A. <header>", "B. <head>", "C. <top>", "D. <h1>"],
+      "answer": 1,
+      "score": 5
+    },
+    {
+      "id": "w2",
+      "type": "single",
+      "title": "以下哪个CSS属性用于设置文本颜色？",
+      "options": ["A. font-color", "B. text-color", "C. color", "D. foreground"],
+      "answer": 2,
+      "score": 5
+    },
+    {
+      "id": "w3",
+      "type": "single",
+      "title": "JavaScript中，以下哪个关键字用于声明常量？",
+      "options": ["A. var", "B. let", "C. const", "D. static"],
+      "answer": 2,
+      "score": 5
+    },
+    {
+      "id": "w4",
+      "type": "single",
+      "title": "以下哪个HTML标签用于创建超链接？",
+      "options": ["A. <link>", "B. <a>", "C. <href>", "D. <url>"],
+      "answer": 1,
+      "score": 5
+    },
+    {
+      "id": "w5",
+      "type": "single",
+      "title": "CSS中，以下哪个选择器的优先级最高？",
+      "options": ["A. 元素选择器", "B. 类选择器", "C. ID选择器", "D. 内联样式"],
+      "answer": 3,
+      "score": 5
+    },
+    {
+      "id": "w6",
+      "type": "multiple",
+      "title": "以下哪些是HTML5新增的语义化标签？（多选）",
+      "options": ["A. <article>", "B. <section>", "C. <font>", "D. <nav>"],
+      "answer": [0, 1, 3],
+      "score": 10
+    },
+    {
+      "id": "w7",
+      "type": "multiple",
+      "title": "以下哪些是合法的JavaScript数据类型？（多选）",
+      "options": ["A. string", "B. number", "C. undefined", "D. character"],
+      "answer": [0, 1, 2],
+      "score": 10
+    },
+    {
+      "id": "w8",
+      "type": "fill",
+      "title": "CSS中，用于设置元素外边距的属性名是________。",
+      "answer": "margin",
+      "score": 10
+    },
+    {
+      "id": "w9",
+      "type": "fill",
+      "title": "JavaScript中，用于在控制台输出信息的函数是console.________()。",
+      "answer": "log",
+      "score": 10
+    },
+    {
+      "id": "w10",
+      "type": "fill",
+      "title": "HTML中，用于引入外部CSS文件的标签是________。",
+      "answer": "link",
+      "score": 10
+    },
+    {
+      "id": "w11",
+      "type": "text",
+      "title": "请简述CSS盒模型由哪几部分组成，并说明box-sizing: border-box的作用。",
+      "answer": "由content、padding、border、margin四部分组成。box-sizing: border-box使元素的width/height包含content+padding+border，不再单独计算。",
+      "score": 15
+    },
+    {
+      "id": "w12",
+      "type": "text",
+      "title": "请简述什么是事件冒泡（Event Bubbling），以及如何阻止事件冒泡。",
+      "answer": "事件冒泡指事件从最具体的元素开始，逐级向上传播到父元素。使用event.stopPropagation()可以阻止事件冒泡。",
+      "score": 10
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "test_import",
+  "title": "计算机基础综合测试（导入测试用）",
+  "timeLimit": 1200,
+  "description": "这是一份用于测试JSON导入功能的试卷，共10题，覆盖单选、多选、填空、简答四种题型。满分80分（简答题不计入自动评分）。",
+  "questions": [
+    {
+      "id": "t1",
+      "type": "single",
+      "title": "1 Byte 等于多少 bit？",
+      "options": ["A. 4", "B. 8", "C. 16", "D. 32"],
+      "answer": 1,
+      "score": 5
+    },
+    {
+      "id": "t2",
+      "type": "single",
+      "title": "以下哪种数据结构是先进后出（LIFO）的？",
+      "options": ["A. 队列", "B. 栈", "C. 链表", "D. 二叉树"],
+      "answer": 1,
+      "score": 5
+    },
+    {
+      "id": "t3",
+      "type": "single",
+      "title": "二进制数 1010 对应的十进制是多少？",
+      "options": ["A. 8", "B. 9", "C. 10", "D. 12"],
+      "answer": 2,
+      "score": 5
+    },
+    {
+      "id": "t4",
+      "type": "multiple",
+      "title": "以下哪些属于计算机的输出设备？（多选）",
+      "options": ["A. 显示器", "B. 打印机", "C. 键盘", "D. 音箱"],
+      "answer": [0, 1, 3],
+      "score": 10
+    },
+    {
+      "id": "t5",
+      "type": "multiple",
+      "title": "以下哪些编程语言是解释型语言？（多选）",
+      "options": ["A. Python", "B. JavaScript", "C. C++", "D. PHP"],
+      "answer": [0, 1, 3],
+      "score": 10
+    },
+    {
+      "id": "t6",
+      "type": "fill",
+      "title": "在关系型数据库中，用于从表中查询数据的 SQL 关键字是________。",
+      "answer": "SELECT",
+      "score": 10
+    },
+    {
+      "id": "t7",
+      "type": "fill",
+      "title": "Git 中，用于将本地修改提交到本地仓库的命令是 git ________。",
+      "answer": "commit",
+      "score": 10
+    },
+    {
+      "id": "t8",
+      "type": "fill",
+      "title": "在 Linux 系统中，用于列出当前目录文件的命令是________。",
+      "answer": "ls",
+      "score": 10
+    },
+    {
+      "id": "t9",
+      "type": "text",
+      "title": "请简述面向对象编程（OOP）的三大基本特征，并简要说明每个特征的含义。",
+      "answer": "封装：将数据和操作数据的方法绑定在一起，隐藏内部实现细节；继承：子类可以继承父类的属性和方法，实现代码复用；多态：同一接口可以有不同的实现方式，允许不同类的对象对同一消息做出不同的响应。",
+      "score": 10
+    },
+    {
+      "id": "t10",
+      "type": "text",
+      "title": "请简述什么是死锁（Deadlock），以及死锁产生的四个必要条件。",
+      "answer": "死锁是指两个或多个进程在执行过程中因争夺资源而互相等待的现象。四个必要条件：互斥条件、请求与保持条件、不可剥夺条件、循环等待条件。",
+      "score": 5
+    }
+  ]
+}
